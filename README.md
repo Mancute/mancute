@@ -12,6 +12,7 @@ Vì sao cộng đồng ACG ngày càng phát triển trên toàn cầu?
 1. If you could live in any anime universe, which one would you choose and why?
 Good to know the regular rewards are staying the same.
 Decentralized identity (DID) là gì?
+Vì sao chè ỷ thường được dùng trong các dịp lễ cúng?
 Nên chọn đậu mới hay đậu cũ để nấu chè?
 Có nên cho nước cốt dừa vào nhân chè ỷ không?
 Những nguyên liệu nào giúp món chè đậu hấp dẫn hơn?
