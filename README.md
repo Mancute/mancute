@@ -19,6 +19,7 @@ Có nên cho nước cốt dừa vào nhân chè ỷ không?
 Những nguyên liệu nào giúp món chè đậu hấp dẫn hơn?
 Nguyên liệu chính để làm chè ỷ là gì?
 Có thể làm chè ỷ nhân dừa không?
+Theo bạn, yếu tố nào quyết định một chén chè ỷ ngon: viên chè, nước đường hay nước cốt dừa?
 Khi nào nên cho viên chè vào nồi nước đường?
 Làm sao để chè đậu có vị béo mà không quá ngậy?
 so you're back at the end of the line.
