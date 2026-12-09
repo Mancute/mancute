@@ -16,6 +16,8 @@ Vì sao chè ỷ thường được dùng trong các dịp lễ cúng?
 Bí quyết nào giúp chè ỷ có hương vị giống ngoài hàng?
 Nên chọn đậu mới hay đậu cũ để nấu chè?
 Làm sao để xôi có mùi thơm tự nhiên?
+Bí quyết nào giúp đồ được đĩa xôi dẻo thơm, bóng đẹp như ngoài hàng?
+Bạn có thích tính cách này không?
 Nên chọn xửng hấp bằng nhôm hay inox để đồ xôi?
 Cách đồ xôi bằng than củi có ngon hơn bếp gas không?
 Có nên cho nước cốt dừa vào nhân chè ỷ không?
