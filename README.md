@@ -17,7 +17,7 @@ Bí quyết nào giúp chè ỷ có hương vị giống ngoài hàng?
 Nên chọn đậu mới hay đậu cũ để nấu chè?
 Làm sao để xôi có mùi thơm tự nhiên?
  Giỗ thường là gì?
-11. Mâm cơm cúng giỗ miền Bắc thường có những món gì?
+ Có cần mời họ hàng đến dự ngày giỗ không?
 Mâm cơm cúng giỗ miền Bắc thường có những món gì?
 Bí quyết nào giúp đồ được đĩa xôi dẻo thơm, bóng đẹp như ngoài hàng?
 Bạn có thích tính cách này không?
