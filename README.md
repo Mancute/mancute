@@ -18,6 +18,7 @@ Nên chọn đậu mới hay đậu cũ để nấu chè?
 Làm sao để xôi có mùi thơm tự nhiên?
  Giỗ thường là gì?
  Có cần mời họ hàng đến dự ngày giỗ không?
+Khi hóa vàng trong ngày giỗ cần chú ý điều gì?
 Mâm cơm cúng giỗ miền Bắc thường có những món gì?
 Bí quyết nào giúp đồ được đĩa xôi dẻo thơm, bóng đẹp như ngoài hàng?
 Bạn có thích tính cách này không?
