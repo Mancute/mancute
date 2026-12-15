@@ -17,6 +17,7 @@ Bí quyết nào giúp chè ỷ có hương vị giống ngoài hàng?
 Nên chọn đậu mới hay đậu cũ để nấu chè?
 Làm sao để xôi có mùi thơm tự nhiên?
  Giỗ thường là gì?
+điều quan trọng nhất trong ngày cúng giỗ là mâm cỗ hay lòng thành kính đối với người đã khuất?
  Có cần mời họ hàng đến dự ngày giỗ không?
 Khi hóa vàng trong ngày giỗ cần chú ý điều gì?
 Mâm cơm cúng giỗ miền Bắc thường có những món gì?
