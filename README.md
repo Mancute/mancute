@@ -19,6 +19,7 @@ Làm sao để xôi có mùi thơm tự nhiên?
  Giỗ thường là gì?
 điều quan trọng nhất trong ngày cúng giỗ là mâm cỗ hay lòng thành kính đối với người đã khuất?
 25. El Niño có thể gây cháy rừng ở những khu vực nào?
+26. 31. El Niño ảnh hưởng như thế nào đến thời tiết Việt Nam?
 15. Dòng hải lưu có liên quan gì đến hiện tượng El Niño?
 Nhiệt độ nước biển thay đổi như thế nào trong thời kỳ El Niño?
  Có cần mời họ hàng đến dự ngày giỗ không?
