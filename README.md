@@ -21,6 +21,7 @@ Làm sao để xôi có mùi thơm tự nhiên?
 25. El Niño có thể gây cháy rừng ở những khu vực nào?
 26. 31. El Niño ảnh hưởng như thế nào đến thời tiết Việt Nam?
   El Niño có làm gia tăng tình trạng xâm nhập mặn không?
+40. Việt Nam cần có những giải pháp nào để giảm thiểu thiệt hại do El Niño?
 15. Dòng hải lưu có liên quan gì đến hiện tượng El Niño?
 Nhiệt độ nước biển thay đổi như thế nào trong thời kỳ El Niño?
  Có cần mời họ hàng đến dự ngày giỗ không?
