@@ -18,6 +18,7 @@ Nên chọn đậu mới hay đậu cũ để nấu chè?
 Làm sao để xôi có mùi thơm tự nhiên?
  Giỗ thường là gì?
 điều quan trọng nhất trong ngày cúng giỗ là mâm cỗ hay lòng thành kính đối với người đã khuất?
+50. Liệu con người có thể dự báo chính xác thời điểm và mức độ của El Niño trong tương lai không?
 44. Các quốc gia cần hợp tác như thế nào để ứng phó với El Niño?
 25. El Niño có thể gây cháy rừng ở những khu vực nào?
 26. 31. El Niño ảnh hưởng như thế nào đến thời tiết Việt Nam?
