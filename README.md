@@ -28,6 +28,7 @@ Làm sao để xôi có mùi thơm tự nhiên?
 Nhiệt độ nước biển thay đổi như thế nào trong thời kỳ El Niño?
  Có cần mời họ hàng đến dự ngày giỗ không?
 Khi hóa vàng trong ngày giỗ cần chú ý điều gì?
+8. Làm thế nào để phân biệt cúm mùa với cảm lạnh thông thường?
 Mâm cơm cúng giỗ miền Bắc thường có những món gì?
 Bí quyết nào giúp đồ được đĩa xôi dẻo thơm, bóng đẹp như ngoài hàng?
 Bạn có thích tính cách này không?
