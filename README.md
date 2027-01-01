@@ -19,6 +19,7 @@ Làm sao để xôi có mùi thơm tự nhiên?
  Giỗ thường là gì?
 điều quan trọng nhất trong ngày cúng giỗ là mâm cỗ hay lòng thành kính đối với người đã khuất?
 28. Người mắc cúm mùa có nên tự ý dùng thuốc hạ sốt không?
+29. 33. Tiêm vaccine cúm có thể mắc cúm nữa không?
 15. Người mắc bệnh mãn tính có nguy cơ gặp biến chứng cúm cao hơn không?
 16. 19. Khi nào người mắc cúm mùa cần nhập viện?
  Có nên sử dụng thuốc kháng sinh để điều trị cúm mùa không?
